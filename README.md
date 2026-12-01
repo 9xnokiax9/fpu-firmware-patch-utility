@@ -6,7 +6,7 @@ làm sạch Intel ME và dựng lại BIOS, tách ảnh BIOS chuẩn từ gói c
 máy (DMI / Serial / key Windows), mở khoá — xoá mật khẩu BIOS, cùng các công cụ xử lý firmware Apple
 (EFI / T2). Kho ME sạch và FIT được tải tự động theo đúng đời máy đang xử lý, có đối chiếu SHA256.
 
-> Kho GitHub này chỉ chứa **bản phát hành (file EXE)**
+> Kho GitHub này chỉ chứa **bản phát hành (file EXE)**, không chứa mã nguồn.
 
 ## Tải về & cập nhật
 
