@@ -53,7 +53,7 @@ Lấy ảnh BIOS chuẩn từ gói cập nhật chính hãng, nhận diện đ�
   sửa DMI trong chip EC cho dòng HP AMD.
 - **Key Windows OEM (MSDM)** — đọc, sửa và nạp lại key Windows OEM nhúng trong BIOS, hoạt động với nhiều hãng
   nhờ nhận diện theo cấu trúc chuẩn thay vì theo từng hãng.
-- **Nạp DMI gốc + key Windows sang BIOS mới** — tuỳ chọn tự chép DMI và key Windows từ dump gốc sang BIOS vừa
+- **Nạp DMI gốc + key Windows sang BIOS mới** *(đang bảo trì từ V3.26, tạm ẩn)* — tuỳ chọn tự chép DMI và key Windows từ dump gốc sang BIOS vừa
   dựng lại, để BIOS mới giữ đúng danh tính máy.
 
 ### Mở khoá và xoá mật khẩu BIOS
